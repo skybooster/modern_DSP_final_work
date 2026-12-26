@@ -1,0 +1,90 @@
+{
+  "output_dir": "C:\\\u5927\u56db\u4e0a\\\u73b0\u4ee3\u6570\u5b57\u4fe1\u53f7\u5904\u7406\\\u671f\u672b\u62a5\u544a\\sim_results",
+  "music_estimator_rmse_deg": 0.11808606650394321,
+  "ideal_feedback_music_beam_gain_db": -0.0007172458235353798,
+  "error_free_quantized_beam_gain_db": -0.016966380654752138,
+  "error_free_quantized_doa_rmse_deg": 0.5619531605307403,
+  "frames": 500,
+  "feedback_snr_points": 6,
+  "ldpc_syndrome_valid": true,
+  "results": [
+    {
+      "ebn0_db": -2.0,
+      "uncoded_ber": 0.13054166666666667,
+      "ldpc_ber": 0.16433333333333333,
+      "uncoded_bler": 1.0,
+      "ldpc_bler": 0.976,
+      "uncoded_doa_rmse_deg": 24.129802429449065,
+      "ldpc_doa_rmse_deg": 26.266265950837713,
+      "uncoded_mean_beam_gain_db": -6.6233608086548506,
+      "ldpc_mean_beam_gain_db": -7.846752457872782,
+      "uncoded_outage_gt_3db": 0.338,
+      "ldpc_outage_gt_3db": 0.39675
+    },
+    {
+      "ebn0_db": 0.0,
+      "uncoded_ber": 0.07845833333333334,
+      "ldpc_ber": 0.072,
+      "uncoded_bler": 0.982,
+      "ldpc_bler": 0.806,
+      "uncoded_doa_rmse_deg": 19.156060196536536,
+      "ldpc_doa_rmse_deg": 17.806273433458838,
+      "uncoded_mean_beam_gain_db": -4.391753535893524,
+      "ldpc_mean_beam_gain_db": -3.678366381990006,
+      "uncoded_outage_gt_3db": 0.227,
+      "ldpc_outage_gt_3db": 0.1895
+    },
+    {
+      "ebn0_db": 2.0,
+      "uncoded_ber": 0.03833333333333333,
+      "ldpc_ber": 0.013791666666666667,
+      "uncoded_bler": 0.854,
+      "ldpc_bler": 0.308,
+      "uncoded_doa_rmse_deg": 14.010914635377919,
+      "ldpc_doa_rmse_deg": 8.401682797378523,
+      "uncoded_mean_beam_gain_db": -2.24527543420593,
+      "ldpc_mean_beam_gain_db": -0.7394597018128204,
+      "uncoded_outage_gt_3db": 0.1145,
+      "ldpc_outage_gt_3db": 0.0385
+    },
+    {
+      "ebn0_db": 4.0,
+      "uncoded_ber": 0.011541666666666667,
+      "ldpc_ber": 0.001375,
+      "uncoded_bler": 0.434,
+      "ldpc_bler": 0.06,
+      "uncoded_doa_rmse_deg": 7.698258457498531,
+      "ldpc_doa_rmse_deg": 2.356447841864345,
+      "uncoded_mean_beam_gain_db": -0.622274260749316,
+      "ldpc_mean_beam_gain_db": -0.06355255117341904,
+      "uncoded_outage_gt_3db": 0.0345,
+      "ldpc_outage_gt_3db": 0.003
+    },
+    {
+      "ebn0_db": 6.0,
+      "uncoded_ber": 0.002416666666666667,
+      "ldpc_ber": 8.333333333333333e-05,
+      "uncoded_bler": 0.112,
+      "ldpc_bler": 0.004,
+      "uncoded_doa_rmse_deg": 3.496881794567644,
+      "ldpc_doa_rmse_deg": 0.5635580653123331,
+      "uncoded_mean_beam_gain_db": -0.1585220161884914,
+      "ldpc_mean_beam_gain_db": -0.017080659453377403,
+      "uncoded_outage_gt_3db": 0.0075,
+      "ldpc_outage_gt_3db": 0.0
+    },
+    {
+      "ebn0_db": 8.0,
+      "uncoded_ber": 0.00025,
+      "ldpc_ber": 0.0,
+      "uncoded_bler": 0.012,
+      "ldpc_bler": 0.0,
+      "uncoded_doa_rmse_deg": 0.9418637452918928,
+      "ldpc_doa_rmse_deg": 0.5619531605307403,
+      "uncoded_mean_beam_gain_db": -0.035250698722334065,
+      "ldpc_mean_beam_gain_db": -0.016966380654752138,
+      "uncoded_outage_gt_3db": 0.00125,
+      "ldpc_outage_gt_3db": 0.0
+    }
+  ]
+}

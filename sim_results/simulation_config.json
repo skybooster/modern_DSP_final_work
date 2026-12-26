@@ -1,0 +1,31 @@
+{
+  "seed": 20261226,
+  "array_elements": 8,
+  "array_spacing": "lambda/2",
+  "array_snr_db": 10.0,
+  "snapshots": 64,
+  "angle_range_deg": [
+    -60.0,
+    60.0
+  ],
+  "quantization_bits": 6,
+  "gray_mapping": true,
+  "angles_per_ldpc_codeword": 8,
+  "ldpc_n": 96,
+  "ldpc_k": 48,
+  "ldpc_rate": 0.5,
+  "ldpc_decoder": "normalized min-sum",
+  "ldpc_iterations": 30,
+  "frames_per_ebn0": 500,
+  "ebn0_db": [
+    -2.0,
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0
+  ],
+  "beam_gain_definition": "|a(theta)^H a(theta_fb)|^2 / M^2",
+  "music_grid_step_deg": 0.25,
+  "note": "Both feedback methods use the same MUSIC estimates and quantizer."
+}

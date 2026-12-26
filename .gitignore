@@ -1,0 +1,8 @@
+# 默认忽略仓库中除本次作业提交物之外的所有文件
+/*
+!/.gitignore
+
+# 需要纳入版本管理的文件
+!/doa_ldpc_simulation.py
+!/final_work_of_mordern_DSP.ipynb
+!/sim_results/
